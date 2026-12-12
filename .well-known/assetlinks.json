@@ -1,0 +1,26 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.elitehackers.owner",
+      "sha256_cert_fingerprints": ["5D:95:5C:C8:85:F9:FC:84:FF:51:E9:DD:EB:A4:AD:80:FB:A0:42:8A:AE:B7:86:E8:11:41:80:85:9E:05:9D:20"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.elitehackers.seller",
+      "sha256_cert_fingerprints": ["5D:95:5C:C8:85:F9:FC:84:FF:51:E9:DD:EB:A4:AD:80:FB:A0:42:8A:AE:B7:86:E8:11:41:80:85:9E:05:9D:20"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.elitehackers.aimai",
+      "sha256_cert_fingerprints": ["5D:95:5C:C8:85:F9:FC:84:FF:51:E9:DD:EB:A4:AD:80:FB:A0:42:8A:AE:B7:86:E8:11:41:80:85:9E:05:9D:20"]
+    }
+  }
+]
